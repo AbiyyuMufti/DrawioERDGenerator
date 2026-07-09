@@ -1,0 +1,44 @@
+﻿Table Name,Responsibility,Group
+bmk_comparison_machines,Business Data,Bagmaker Comparison
+bmk_comparison_mappings,Business Data,Bagmaker Comparison
+canister_height_to_sizes,Admin Configuration,Canister Data
+canister_heights,Admin Configuration,Canister Data
+canister_label_per_sizes,Admin Configuration,Canister Data
+canister_labeling_speeds,Admin Configuration,Canister Data
+canister_speed_machine_proportions,Admin Configuration,Canister Data
+canister_speeds,Admin Configuration,Canister Data
+canister_piece_counters,Business Data,Canister Data
+changeover_thresholds,Admin Configuration,Efficiency
+non_pc_fryer_throughput,Admin Configuration,Efficiency
+thresholds,Admin Configuration,Efficiency
+efficiencies,Business Data,Efficiency
+net_status_records,Business Data,"Efficiency, Status & Issue Monitoring"
+net_issue_records,Business Data,"Efficiency, Status & Issue Monitoring"
+file_to_issue_records,Business Data,Feedback Input
+file_to_supervisor_remarks,Business Data,Feedback Input
+files,Business Data,Feedback Input
+issue_record_logs,Business Data,Feedback Input
+line_to_equipment_issues,Business Data,Feedback Input
+overrun_records,Business Data,Feedback Input
+status_record_logs,Business Data,Feedback Input
+supervisor_remarks,Business Data,Feedback Input
+issue_categories,Master Reference,Feedback Input
+issues,Master Reference,Feedback Input
+root_causes,Master Reference,Feedback Input
+statuses,Master Reference,Feedback Input
+sub_equipments,Master Reference,Feedback Input
+issue_records,Business Data,"Feedback Input, Status & Issue Monitoring"
+status_records,Business Data,"Feedback Input, Status & Issue Monitoring"
+isometric_reference,Master Reference,Isometric Map
+isometric_zoom,Master Reference,Isometric Map
+notification_readers,Business Data,Notification
+notifications,Business Data,Notification
+machine_flavors,Admin Configuration,Production Configuration
+line_configurations,Business Data,Production Configuration
+alarms,Master Reference,Production Configuration
+equipment_lines,Master Reference,Production Configuration
+production_config,Master Reference,Production Configuration
+production_config_eq_lines,Master Reference,Production Configuration
+production_config_map,Master Reference,Production Configuration
+scheduled_events,Business Data,Status & Issue Monitoring
+trailing_status_log,Business Data,Status & Issue Monitoring

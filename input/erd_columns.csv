@@ -1,0 +1,540 @@
+"table_schema","table_name","ordinal_position","column_name","data_type","character_maximum_length","numeric_precision","numeric_scale","is_nullable","column_default"
+oee,alarms,1,alarm_id,integer,,32,0,NO,nextval('alarms_alarm_id_seq'::regclass)
+oee,alarms,2,alarm_code,character varying,32,,,YES,
+oee,alarms,3,line_id,smallint,,16,0,YES,
+oee,alarms,4,equipment_id,integer,,32,0,YES,
+oee,alarms,5,alarm_description,character varying,1024,,,YES,
+oee,alarms,7,created_at,timestamp without time zone,,,,YES,CURRENT_TIMESTAMP
+oee,alarms,8,created_by,uuid,,,,YES,
+oee,alarms,9,alarm_name,character varying,100,,,YES,
+oee,alarms,10,alarm_tag_name,character varying,100,,,YES,
+oee,bmk_comparison,1,bmk_comparison_id,integer,,32,0,NO,nextval('bmk_comparison_bmk_comparison_id_seq'::regclass)
+oee,bmk_comparison,2,packing_plan_result_id,bigint,,64,0,YES,
+oee,bmk_comparison,3,line_id,smallint,,16,0,YES,
+oee,bmk_comparison,4,equipment_id,integer,,32,0,YES,
+oee,bmk_comparison,5,bank_loop_name,character varying,128,,,YES,
+oee,bmk_comparison,6,start_time,timestamp without time zone,,,,YES,
+oee,bmk_comparison,7,end_time,timestamp without time zone,,,,YES,
+oee,bmk_comparison,8,size,character varying,64,,,YES,'N/A'::character varying
+oee,bmk_comparison,9,flavor,character varying,64,,,YES,'N/A'::character varying
+oee,bmk_comparison,10,averagegga,real,,24,,YES,
+oee,bmk_comparison,11,goodbag,real,,24,,YES,
+oee,bmk_comparison,12,productionvolume,real,,24,,YES,
+oee,bmk_comparison,13,efficiency,real,,24,,YES,
+oee,bmk_comparison,14,bmkspeed,real,,24,,YES,
+oee,bmk_comparison,15,chipconsumption,real,,24,,YES,
+oee,bmk_comparison,16,pssn,real,,24,,YES,"0"
+oee,bmk_comparison,17,basechipconsumption,real,,24,,YES,
+oee,bmk_comparison,18,targetefficiency,real,,24,,YES,
+oee,bmk_comparison,19,targetbmkspeed,real,,24,,YES,
+oee,bmk_comparison,20,targetproductionvolume,real,,24,,YES,
+oee,bmk_comparison,21,targetgoodbag,real,,24,,YES,
+oee,bmk_comparison,22,created_at,timestamp without time zone,,,,YES,CURRENT_TIMESTAMP
+oee,bmk_comparison,23,created_by,uuid,,,,YES,
+oee,bmk_comparison,24,is_historical,boolean,,,,YES,false
+oee,bmk_comparison,25,is_productive,boolean,,,,YES,true
+oee,bmk_comparison,26,machine_flavor,character varying,64,,,YES,'N/A'::character varying
+oee,bmk_comparison,27,planned_start_time,timestamp without time zone,,,,YES,
+oee,bmk_comparison,28,planned_end_time,timestamp without time zone,,,,YES,
+oee,bmk_comparison_machines,1,bmk_comparison_machine_id,bigint,,64,0,NO,nextval('bmk_comparison_machines_bmk_comparison_machine_id_seq'::regclass)
+oee,bmk_comparison_machines,3,line_id,smallint,,16,0,YES,
+oee,bmk_comparison_machines,4,equipment_id,integer,,32,0,YES,
+oee,bmk_comparison_machines,5,bank_loop_name,character varying,128,,,YES,
+oee,bmk_comparison_machines,6,start_time,timestamp without time zone,,,,YES,
+oee,bmk_comparison_machines,7,end_time,timestamp without time zone,,,,YES,
+oee,bmk_comparison_machines,10,size,character varying,64,,,YES,'N/A'::character varying
+oee,bmk_comparison_machines,11,flavor,character varying,64,,,YES,'N/A'::character varying
+oee,bmk_comparison_machines,13,averagegga,real,,24,,YES,
+oee,bmk_comparison_machines,14,goodbag,real,,24,,YES,
+oee,bmk_comparison_machines,15,productionvolume,real,,24,,YES,
+oee,bmk_comparison_machines,16,efficiency,real,,24,,YES,
+oee,bmk_comparison_machines,17,bmkspeed,real,,24,,YES,
+oee,bmk_comparison_machines,18,chipconsumption,real,,24,,YES,
+oee,bmk_comparison_machines,19,pssn,real,,24,,YES,"0"
+oee,bmk_comparison_machines,20,basechipconsumption,real,,24,,YES,
+oee,bmk_comparison_machines,25,is_historical,boolean,,,,YES,false
+oee,bmk_comparison_machines,27,created_at,timestamp without time zone,,,,YES,CURRENT_TIMESTAMP
+oee,bmk_comparison_machines,28,created_by,uuid,,,,YES,
+oee,bmk_comparison_machines,29,updated_at,timestamp without time zone,,,,YES,CURRENT_TIMESTAMP
+oee,bmk_comparison_machines,30,updated_by,uuid,,,,YES,
+oee,bmk_comparison_machines,32,min_start_time,timestamp without time zone,,,,YES,
+oee,bmk_comparison_machines,34,goodbagcalculated,real,,24,,YES,
+oee,bmk_comparison_machines,35,targetbpmmachine,real,,24,,YES,
+oee,bmk_comparison_machines,39,dh,real,,24,,YES,"0"
+oee,bmk_comparison_machines,40,sdt,real,,24,,YES,"0"
+oee,bmk_comparison_machines,41,efficiencycalculated,real,,24,,YES,
+oee,bmk_comparison_machines,42,is_productive,boolean,,,,YES,
+oee,bmk_comparison_machines,43,cut_type,character varying,64,,,YES,
+oee,bmk_comparison_machines,44,deleted_at,timestamp without time zone,,,,YES,
+oee,bmk_comparison_machines,45,parent_id,bigint,,64,0,YES,
+oee,bmk_comparison_machines,46,fork_type,character varying,20,,,NO,'root'::character varying
+oee,bmk_comparison_machines,48,suspect_group_id,bigint,,64,0,YES,
+oee,bmk_comparison_machines,49,total_gga,real,,24,,YES,
+oee,bmk_comparison_machines,50,bmk_speed_area,real,,24,,YES,
+oee,bmk_comparison_machines,51,bmk_speed_dur,real,,24,,YES,
+oee,bmk_comparison_machines,52,chip_consumption_area,real,,24,,YES,
+oee,bmk_comparison_machines,53,chip_consumption_dur,real,,24,,YES,
+oee,bmk_comparison_mappings,1,bmk_comparison_mapping_id,integer,,32,0,NO,nextval('bmk_comparison_mappings_bmk_comparison_mapping_id_seq'::regclass)
+oee,bmk_comparison_mappings,2,equipment_id,integer,,32,0,YES,
+oee,bmk_comparison_mappings,3,min_start_time,timestamp without time zone,,,,YES,
+oee,bmk_comparison_mappings,4,packing_plan_result_id,bigint,,64,0,YES,
+oee,bmk_comparison_mappings,5,created_at,timestamp without time zone,,,,YES,CURRENT_TIMESTAMP
+oee,bmk_comparison_mappings,6,created_by,uuid,,,,YES,
+oee,bmk_comparison_mappings,7,deleted_at,timestamp without time zone,,,,YES,
+oee,bmk_comparison_mappings,8,deleted_by,uuid,,,,YES,
+oee,canister_height_to_sizes,1,canister_height_to_size_id,integer,,32,0,NO,nextval('canister_height_to_sizes_canister_height_to_size_id_seq'::regclass)
+oee,canister_height_to_sizes,2,height_id,integer,,32,0,NO,
+oee,canister_height_to_sizes,3,size_id,character varying,4,,,NO,
+oee,canister_height_to_sizes,4,created_at,timestamp without time zone,,,,YES,
+oee,canister_height_to_sizes,5,created_by,uuid,,,,YES,
+oee,canister_height_to_sizes,8,end_time,timestamp without time zone,,,,YES,
+oee,canister_heights,1,canister_height_id,integer,,32,0,NO,nextval('canister_heights_canister_height_id_seq'::regclass)
+oee,canister_heights,2,height,real,,24,,NO,
+oee,canister_heights,3,height_tolerance,integer,,32,0,YES,
+oee,canister_heights,4,created_at,timestamp without time zone,,,,YES,
+oee,canister_heights,5,created_by,uuid,,,,YES,
+oee,canister_heights,8,end_time,timestamp without time zone,,,,YES,
+oee,canister_label_per_sizes,1,canister_label_per_size_id,integer,,32,0,NO,nextval('canister_label_per_sizes_canister_label_per_size_id_seq'::regclass)
+oee,canister_label_per_sizes,2,size_id,character varying,4,,,NO,
+oee,canister_label_per_sizes,3,can_tube,integer,,32,0,YES,
+oee,canister_label_per_sizes,4,theoretical_labeling_output,integer,,32,0,YES,
+oee,canister_label_per_sizes,5,created_at,timestamp without time zone,,,,YES,
+oee,canister_label_per_sizes,6,created_by,uuid,,,,YES,
+oee,canister_label_per_sizes,7,end_time,timestamp without time zone,,,,YES,
+oee,canister_labeling_speeds,1,canister_labeling_speed_id,integer,,32,0,NO,nextval('canister_labeling_speeds_canister_labeling_speed_id_seq'::regclass)
+oee,canister_labeling_speeds,2,labeling_speed,integer,,32,0,NO,
+oee,canister_labeling_speeds,3,created_at,timestamp without time zone,,,,YES,
+oee,canister_labeling_speeds,4,created_by,uuid,,,,YES,
+oee,canister_labeling_speeds,5,end_time,timestamp without time zone,,,,YES,
+oee,canister_piece_counters,1,canister_piece_counter_id,integer,,32,0,NO,nextval('canister_piece_counters_canister_piece_counter_id_seq'::regclass)
+oee,canister_piece_counters,2,equipment_id,integer,,32,0,NO,
+oee,canister_piece_counters,3,size_code,character varying,4,,,NO,
+oee,canister_piece_counters,4,height,double precision,,53,,YES,
+oee,canister_piece_counters,5,min_start_time,timestamp without time zone,,,,YES,
+oee,canister_piece_counters,6,start_time,timestamp without time zone,,,,YES,
+oee,canister_piece_counters,7,end_time,timestamp without time zone,,,,YES,
+oee,canister_piece_counters,8,piece_count,double precision,,53,,YES,
+oee,canister_piece_counters,9,efficiency,double precision,,53,,YES,
+oee,canister_piece_counters,10,target_speed,double precision,,53,,YES,
+oee,canister_piece_counters,11,created_at,timestamp without time zone,,,,YES,CURRENT_TIMESTAMP
+oee,canister_piece_counters,12,created_by,timestamp without time zone,,,,YES,
+oee,canister_piece_counters,13,is_historical,boolean,,,,YES,false
+oee,canister_speed_machine_proportions,1,canister_speed_machine_proportion_id,integer,,32,0,NO,nextval('canister_speed_machine_propor_canister_speed_machine_propor_seq'::regclass)
+oee,canister_speed_machine_proportions,2,size_id,character varying,4,,,NO,
+oee,canister_speed_machine_proportions,3,vrmk,double precision,,53,,YES,
+oee,canister_speed_machine_proportions,4,lfm4,double precision,,53,,YES,
+oee,canister_speed_machine_proportions,5,created_at,timestamp without time zone,,,,YES,
+oee,canister_speed_machine_proportions,6,created_by,uuid,,,,YES,
+oee,canister_speed_machine_proportions,7,end_time,timestamp without time zone,,,,YES,
+oee,canister_speeds,1,canister_speed_id,integer,,32,0,NO,nextval('canister_speeds_canister_speed_id_seq'::regclass)
+oee,canister_speeds,2,machine_code,integer,,32,0,NO,
+oee,canister_speeds,3,size_id,character varying,4,,,NO,
+oee,canister_speeds,4,canister_speed,integer,,32,0,YES,
+oee,canister_speeds,5,created_at,timestamp without time zone,,,,YES,
+oee,canister_speeds,6,created_by,uuid,,,,YES,
+oee,canister_speeds,7,end_time,timestamp without time zone,,,,YES,
+oee,changeover_thresholds,1,changeover_threshold_id,integer,,32,0,NO,nextval('changeover_thresholds_changeover_threshold_id_seq'::regclass)
+oee,changeover_thresholds,2,priority,smallint,,16,0,YES,
+oee,changeover_thresholds,3,issue_id,integer,,32,0,YES,
+oee,changeover_thresholds,4,line_id,smallint,,16,0,YES,
+oee,changeover_thresholds,5,before,character varying,256,,,YES,
+oee,changeover_thresholds,6,after,character varying,256,,,YES,
+oee,changeover_thresholds,7,threshold,real,,24,,YES,
+oee,changeover_thresholds,8,threshold_uom,character varying,32,,,YES,
+oee,changeover_thresholds,9,is_upper,boolean,,,,YES,
+oee,changeover_thresholds,10,created_at,timestamp without time zone,,,,YES,now()
+oee,changeover_thresholds,11,created_by,uuid,,,,YES,
+oee,changeover_thresholds,12,deleted_at,timestamp without time zone,,,,YES,'9999-12-31 23:59:59'::timestamp without time zone
+oee,changeover_thresholds,13,deleted_by,uuid,,,,YES,
+oee,efficiencies,1,efficiency_id,integer,,32,0,NO,nextval('efficiencies_efficiency_id_seq'::regclass)
+oee,efficiencies,2,date,timestamp without time zone,,,,YES,
+oee,efficiencies,3,line_id,smallint,,16,0,YES,
+oee,efficiencies,4,th,real,,24,,YES,
+oee,efficiencies,5,dh,real,,24,,YES,
+oee,efficiencies,6,sdt,real,,24,,YES,
+oee,efficiencies,7,udt,real,,24,,YES,
+oee,efficiencies,8,frs,real,,24,,YES,
+oee,efficiencies,9,pssn,real,,24,,YES,
+oee,efficiencies,12,ap,real,,24,,YES,
+oee,efficiencies,36,created_at,timestamp without time zone,,,,YES,now()
+oee,efficiencies,37,updated_at,timestamp without time zone,,,,YES,
+oee,efficiencies,38,apsap,real,,24,,YES,
+oee,efficiencies,39,apmachine,real,,24,,YES,
+oee,efficiencies,40,frstheoretical,real,,24,,YES,
+oee,efficiencies,41,frsmachine,real,,24,,YES,
+oee,efficiencies,74,wrawinput,real,,24,,YES,
+oee,efficiencies,75,woptinput,real,,24,,YES,
+oee,efficiencies,76,wbaseinput,real,,24,,YES,
+oee,efficiencies,77,wssninput,real,,24,,YES,
+oee,efficiencies,78,wggainput,real,,24,,YES,
+oee,efficiencies,79,tptrue,real,,24,,YES,
+oee,efficiencies,80,tpnet,real,,24,,YES,
+oee,efficiencies,81,tpneth,real,,24,,YES,
+oee,efficiencies,82,tptrueh,real,,24,,YES,
+oee,efficiencies,83,aph,real,,24,,YES,
+oee,efficiencies,84,wraw,real,,24,,YES,
+oee,efficiencies,85,wopt,real,,24,,YES,
+oee,efficiencies,86,wbase,real,,24,,YES,
+oee,efficiencies,87,wssn,real,,24,,YES,
+oee,efficiencies,88,wgga,real,,24,,YES,
+oee,efficiencies,89,wtot,real,,24,,YES,
+oee,efficiencies,90,wrawh,real,,24,,YES,
+oee,efficiencies,91,wopth,real,,24,,YES,
+oee,efficiencies,92,wbaseh,real,,24,,YES,
+oee,efficiencies,93,wssnh,real,,24,,YES,
+oee,efficiencies,94,wggah,real,,24,,YES,
+oee,efficiencies,95,wtoth,real,,24,,YES,
+oee,efficiencies,96,tlh,real,,24,,YES,
+oee,efficiencies,99,te,real,,24,,YES,
+oee,efficiencies,100,ne,real,,24,,YES,
+oee,efficiencies,101,solid,real,,24,,YES,
+oee,equipment_lines,1,equipment_id,integer,,32,0,NO,
+oee,equipment_lines,2,line_id,smallint,,16,0,NO,
+oee,equipment_lines,3,order,real,,24,,YES,
+oee,equipment_lines,4,equipment_type,character varying,255,,,YES,
+oee,file_to_issue_records,1,file_to_issue_record_id,integer,,32,0,NO,nextval('file_to_issue_records_file_to_issue_record_id_seq'::regclass)
+oee,file_to_issue_records,2,file_id,integer,,32,0,YES,
+oee,file_to_issue_records,3,issue_record_id,bigint,,64,0,YES,
+oee,file_to_issue_records,4,created_at,timestamp without time zone,,,,YES,now()
+oee,file_to_issue_records,5,created_by,uuid,,,,YES,
+oee,file_to_issue_records,6,deleted_at,timestamp without time zone,,,,YES,'9999-12-31 23:59:59'::timestamp without time zone
+oee,file_to_issue_records,7,deleted_by,uuid,,,,YES,
+oee,file_to_supervisor_remarks,1,file_to_supervisor_remark_id,integer,,32,0,NO,nextval('file_to_supervisor_remarks_file_to_supervisor_remark_id_seq'::regclass)
+oee,file_to_supervisor_remarks,2,file_id,integer,,32,0,YES,
+oee,file_to_supervisor_remarks,3,supervisor_remark_id,integer,,32,0,YES,
+oee,file_to_supervisor_remarks,4,created_at,timestamp without time zone,,,,YES,now()
+oee,file_to_supervisor_remarks,5,created_by,uuid,,,,YES,
+oee,file_to_supervisor_remarks,6,deleted_at,timestamp without time zone,,,,YES,'9999-12-31 23:59:59'::timestamp without time zone
+oee,file_to_supervisor_remarks,7,deleted_by,uuid,,,,YES,
+oee,files,1,file_id,bigint,,64,0,NO,nextval('files_file_id_seq'::regclass)
+oee,files,2,file_name,character varying,100,,,YES,
+oee,files,3,file_url,character varying,100,,,YES,
+oee,files,4,created_at,timestamp without time zone,,,,YES,now()
+oee,files,5,created_by,uuid,,,,YES,
+oee,files,6,deleted_at,timestamp without time zone,,,,YES,'9999-12-31 23:59:59'::timestamp without time zone
+oee,files,7,deleted_by,uuid,,,,YES,
+oee,files,8,root_cause_id,smallint,,16,0,YES,
+oee,isometric_reference,1,isometric_reference_id,integer,,32,0,NO,nextval('isometric_reference_isometric_reference_id_seq'::regclass)
+oee,isometric_reference,2,line_id,smallint,,16,0,YES,
+oee,isometric_reference,3,svg_group,character varying,100,,,YES,
+oee,isometric_reference,4,type,character varying,100,,,YES,
+oee,isometric_reference,5,system,character varying,100,,,YES,
+oee,isometric_reference,6,system_id,character varying,100,,,YES,
+oee,isometric_reference,7,equipment_id,integer,,32,0,YES,'-1'::integer
+oee,isometric_reference,8,equipment_code,character varying,100,,,YES,
+oee,isometric_reference,9,parameter_name,character varying,100,,,YES,
+oee,isometric_reference,10,parameter_unit,character varying,100,,,YES,
+oee,isometric_reference,11,has_threshold,boolean,,,,YES,false
+oee,isometric_reference,12,tw_reference,character varying,100,,,YES,
+oee,isometric_reference,13,svg_equipment_id,character varying,100,,,YES,
+oee,isometric_reference,14,svg_param_prefix,character varying,100,,,YES,
+oee,isometric_reference,15,zoom_value,character varying,100,,,YES,
+oee,isometric_reference,16,chart_group,character varying,100,,,YES,
+oee,isometric_reference,17,created_at,timestamp without time zone,,,,YES,CURRENT_TIMESTAMP
+oee,isometric_reference,18,created_by,uuid,,,,YES,
+oee,isometric_reference,19,deleted_at,timestamp without time zone,,,,YES,'9999-12-31 23:59:59'::timestamp without time zone
+oee,isometric_reference,20,deleted_by,uuid,,,,YES,
+oee,isometric_reference,21,chart_query,character varying,100,,,YES,
+oee,isometric_reference,22,threshold_value,jsonb,,,,YES,
+oee,isometric_reference,23,is_parent,boolean,,,,YES,true
+oee,isometric_zoom,1,isometric_zoom_id,integer,,32,0,NO,nextval('isometric_zoom_isometric_zoom_id_seq'::regclass)
+oee,isometric_zoom,2,line_id,smallint,,16,0,YES,
+oee,isometric_zoom,3,svg_equipment_id,character varying,100,,,YES,
+oee,isometric_zoom,4,zoom_value,character varying,100,,,YES,
+oee,isometric_zoom,5,created_at,timestamp without time zone,,,,YES,CURRENT_TIMESTAMP
+oee,isometric_zoom,6,created_by,uuid,,,,YES,
+oee,isometric_zoom,7,deleted_at,timestamp without time zone,,,,YES,'9999-12-31 23:59:59'::timestamp without time zone
+oee,isometric_zoom,8,deleted_by,uuid,,,,YES,
+oee,isometric_zoom,10,gap_value,character varying,100,,,YES,
+oee,isometric_zoom,11,pos_x_deduction,character varying,1000,,,YES,
+oee,isometric_zoom,12,pos_y_deduction,character varying,1000,,,YES,
+oee,issue_categories,1,issue_category_id,smallint,,16,0,NO,nextval('issue_categories_issue_category_id_seq'::regclass)
+oee,issue_categories,2,oee_component_id,smallint,,16,0,YES,
+oee,issue_categories,3,issue_category_name,character varying,100,,,YES,
+oee,issue_categories,4,priority,real,,24,,YES,
+oee,issue_categories,5,created_at,timestamp without time zone,,,,YES,CURRENT_TIMESTAMP
+oee,issue_categories,6,created_by,uuid,,,,YES,
+oee,issue_categories,7,deleted_at,timestamp without time zone,,,,YES,'9999-12-31 23:59:59'::timestamp without time zone
+oee,issue_categories,8,deleted_by,uuid,,,,YES,
+oee,issue_categories,9,color,character varying,100,,,YES,
+oee,issue_record_logs,1,issue_record_log_id,integer,,32,0,NO,nextval('issue_record_logs_issue_record_log_id_seq'::regclass)
+oee,issue_record_logs,2,issue_record_id,bigint,,64,0,YES,
+oee,issue_record_logs,3,type,character varying,32,,,YES,
+oee,issue_record_logs,4,line_id,smallint,,16,0,YES,
+oee,issue_record_logs,5,equipment_id,integer,,32,0,YES,
+oee,issue_record_logs,6,start_time,timestamp without time zone,,,,YES,
+oee,issue_record_logs,7,end_time,timestamp without time zone,,,,YES,
+oee,issue_record_logs,8,duration,real,,24,,YES,
+oee,issue_record_logs,9,lvl1_issue_id,integer,,32,0,YES,
+oee,issue_record_logs,10,lvl2_issue_id,integer,,32,0,YES,
+oee,issue_record_logs,11,lvl3_issue_id,integer,,32,0,YES,
+oee,issue_record_logs,12,lvl4_issue_id,integer,,32,0,YES,
+oee,issue_record_logs,13,lvl4_issue_remarks,character varying,1024,,,YES,
+oee,issue_record_logs,14,remarks,character varying,1024,,,YES,
+oee,issue_record_logs,15,is_ack,boolean,,,,YES,false
+oee,issue_record_logs,17,created_at,timestamp without time zone,,,,YES,CURRENT_TIMESTAMP
+oee,issue_record_logs,18,created_by,uuid,,,,YES,
+oee,issue_record_logs,24,root_cause_id,smallint,,16,0,YES,
+oee,issue_record_logs,25,supervisor_remark_id,integer,,32,0,YES,
+oee,issue_record_logs,29,additional_info,jsonb,,,,YES,
+oee,issue_record_logs,30,planned_start_time,timestamp without time zone,,,,YES,
+oee,issue_record_logs,31,planned_end_time,timestamp without time zone,,,,YES,
+oee,issue_record_logs,36,updated_at,timestamp without time zone,,,,YES,
+oee,issue_record_logs,37,updated_by,uuid,,,,YES,
+oee,issue_record_logs,40,log_created_at,timestamp without time zone,,,,YES,
+oee,issue_records,1,issue_record_id,bigint,,64,0,NO,nextval('issue_records_issue_record_id_seq'::regclass)
+oee,issue_records,2,type,character varying,32,,,YES,
+oee,issue_records,3,line_id,smallint,,16,0,YES,
+oee,issue_records,4,equipment_id,integer,,32,0,YES,
+oee,issue_records,5,start_time,timestamp without time zone,,,,YES,
+oee,issue_records,6,end_time,timestamp without time zone,,,,YES,
+oee,issue_records,7,duration,real,,24,,YES,
+oee,issue_records,8,lvl1_issue_id,integer,,32,0,YES,
+oee,issue_records,9,lvl2_issue_id,integer,,32,0,YES,
+oee,issue_records,10,lvl3_issue_id,integer,,32,0,YES,
+oee,issue_records,11,lvl4_issue_id,integer,,32,0,YES,
+oee,issue_records,12,lvl4_issue_remarks,character varying,1024,,,YES,
+oee,issue_records,13,remarks,character varying,1024,,,YES,
+oee,issue_records,14,is_ack,boolean,,,,YES,false
+oee,issue_records,16,created_at,timestamp without time zone,,,,YES,CURRENT_TIMESTAMP
+oee,issue_records,17,created_by,uuid,,,,YES,
+oee,issue_records,18,updated_at,timestamp without time zone,,,,YES,
+oee,issue_records,19,updated_by,uuid,,,,YES,
+oee,issue_records,20,deleted_at,timestamp without time zone,,,,YES,
+oee,issue_records,21,deleted_by,uuid,,,,YES,
+oee,issue_records,23,root_cause_id,smallint,,16,0,YES,
+oee,issue_records,24,supervisor_remark_id,integer,,32,0,YES,
+oee,issue_records,31,additional_info,jsonb,,,,YES,
+oee,issue_records,32,planned_start_time,timestamp without time zone,,,,YES,
+oee,issue_records,33,planned_end_time,timestamp without time zone,,,,YES,
+oee,issue_records,34,resolve_start_time,timestamp without time zone,,,,YES,
+oee,issue_records,35,resolve_end_time,timestamp without time zone,,,,YES,
+oee,issues,1,issue_id,integer,,32,0,NO,nextval('issues_issue_id_seq'::regclass)
+oee,issues,2,issue_category_id,smallint,,16,0,YES,
+oee,issues,3,issue_parent_id,integer,,32,0,YES,'-1'::integer
+oee,issues,4,line_id,smallint,,16,0,YES,'-1'::integer
+oee,issues,5,level,smallint,,16,0,YES,
+oee,issues,6,issue_name,character varying,100,,,YES,
+oee,issues,7,priority,real,,24,,YES,
+oee,issues,8,can_overrun,boolean,,,,YES,false
+oee,issues,9,is_active,boolean,,,,YES,true
+oee,issues,10,created_at,timestamp without time zone,,,,YES,CURRENT_TIMESTAMP
+oee,issues,11,created_by,uuid,,,,YES,
+oee,issues,12,deleted_at,timestamp without time zone,,,,YES,'9999-12-31 23:59:59'::timestamp without time zone
+oee,issues,13,deleted_by,uuid,,,,YES,
+oee,issues,14,color,character varying,100,,,YES,
+oee,line_configurations,1,line_configurations_id,bigint,,64,0,NO,nextval('line_configurations_line_configurations_id_seq'::regclass)
+oee,line_configurations,2,line_id,integer,,32,0,NO,
+oee,line_configurations,3,production_config_id,integer,,32,0,NO,
+oee,line_configurations,4,start_operating_time,timestamp without time zone,,,,NO,
+oee,line_configurations,5,end_operating_time,timestamp without time zone,,,,YES,'9999-12-31 23:59:59'::timestamp without time zone
+oee,line_configurations,6,created_at,timestamp without time zone,,,,YES,now()
+oee,line_configurations,7,updated_at,timestamp without time zone,,,,YES,
+oee,line_configurations,9,impacted_line_status_id,bigint,,64,0,YES,
+oee,line_to_equipment_issues,1,line_to_equipment_issue_id,bigint,,64,0,NO,nextval('line_to_equipment_issues_line_to_equipment_issue_id_seq'::regclass)
+oee,line_to_equipment_issues,2,line_issue_record_id,bigint,,64,0,YES,
+oee,line_to_equipment_issues,3,equipment_status_record_id,integer,,32,0,YES,
+oee,line_to_equipment_issues,4,created_at,timestamp without time zone,,,,YES,now()
+oee,line_to_equipment_issues,5,created_by,uuid,,,,YES,
+oee,line_to_equipment_issues,6,deleted_at,timestamp without time zone,,,,YES,'9999-12-31 23:59:59'::timestamp without time zone
+oee,line_to_equipment_issues,7,deleted_by,uuid,,,,YES,
+oee,machine_flavors,1,machine_flavor_id,bigint,,64,0,NO,nextval('machine_flavors_machine_flavor_id_seq'::regclass)
+oee,machine_flavors,2,process_area_id,smallint,,16,0,NO,
+oee,machine_flavors,3,line_id,smallint,,16,0,NO,
+oee,machine_flavors,4,material_code,character varying,32,,,YES,
+oee,machine_flavors,5,flavor_machine_name,character varying,255,,,NO,
+oee,machine_flavors,6,created_at,timestamp without time zone,,,,YES,CURRENT_TIMESTAMP
+oee,machine_flavors,7,created_by,uuid,,,,YES,'00000000-0000-0000-0000-000000000000'::uuid
+oee,machine_flavors,8,updated_at,timestamp without time zone,,,,YES,
+oee,machine_flavors,9,updated_by,uuid,,,,YES,
+oee,machine_flavors,10,deleted_at,timestamp without time zone,,,,YES,'9999-12-31 23:59:59'::timestamp without time zone
+oee,machine_flavors,11,deleted_by,uuid,,,,YES,
+oee,net_issue_records,1,net_issue_record_id,integer,,32,0,NO,nextval('net_issue_records_net_issue_record_id_seq'::regclass)
+oee,net_issue_records,2,issue_record_id,bigint,,64,0,YES,
+oee,net_issue_records,3,type,character varying,32,,,YES,
+oee,net_issue_records,4,line_id,smallint,,16,0,YES,
+oee,net_issue_records,5,equipment_id,integer,,32,0,YES,
+oee,net_issue_records,6,start_time,timestamp without time zone,,,,YES,
+oee,net_issue_records,7,end_time,timestamp without time zone,,,,YES,
+oee,net_issue_records,8,duration,real,,24,,YES,
+oee,net_issue_records,9,lvl1_issue_id,integer,,32,0,YES,
+oee,net_issue_records,10,lvl2_issue_id,integer,,32,0,YES,
+oee,net_issue_records,11,lvl3_issue_id,integer,,32,0,YES,
+oee,net_issue_records,12,lvl4_issue_id,integer,,32,0,YES,
+oee,net_issue_records,13,is_ack,boolean,,,,YES,
+oee,net_issue_records,14,created_at,timestamp without time zone,,,,YES,now()
+oee,net_status_records,1,net_status_record_id,integer,,32,0,NO,nextval('net_status_records_net_status_record_id_seq'::regclass)
+oee,net_status_records,2,type,character varying,32,,,YES,
+oee,net_status_records,3,line_id,smallint,,16,0,YES,
+oee,net_status_records,4,equipment_id,integer,,32,0,YES,
+oee,net_status_records,5,issue_record_id,bigint,,64,0,YES,
+oee,net_status_records,6,status_record_id,integer,,32,0,YES,
+oee,net_status_records,7,status_id,integer,,32,0,YES,
+oee,net_status_records,8,start_time,timestamp without time zone,,,,YES,
+oee,net_status_records,9,end_time,timestamp without time zone,,,,YES,
+oee,net_status_records,10,duration,real,,24,,YES,
+oee,net_status_records,11,created_at,timestamp without time zone,,,,YES,CURRENT_TIMESTAMP
+oee,non_pc_fryer_throughput,1,non_pc_fryer_throughput_id,bigint,,64,0,NO,nextval('non_pc_fryer_throughput_non_pc_fryer_throughput_id_seq'::regclass)
+oee,non_pc_fryer_throughput,2,product_cut_type_id,character varying,4,,,NO,
+oee,non_pc_fryer_throughput,3,fryer_throughput_rate,smallint,,16,0,NO,
+oee,non_pc_fryer_throughput,4,valid_from,timestamp without time zone,,,,NO,
+oee,non_pc_fryer_throughput,5,valid_to,timestamp without time zone,,,,NO,
+oee,non_pc_fryer_throughput,6,created_at,timestamp without time zone,,,,NO,CURRENT_TIMESTAMP
+oee,non_pc_fryer_throughput,7,created_by,uuid,,,,NO,'00000000-0000-0000-0000-000000000000'::uuid
+oee,non_pc_fryer_throughput,8,updated_at,timestamp without time zone,,,,YES,
+oee,non_pc_fryer_throughput,9,updated_by,uuid,,,,YES,
+oee,non_pc_fryer_throughput,10,deleted_at,timestamp without time zone,,,,NO,'9999-12-31 23:59:59'::timestamp without time zone
+oee,non_pc_fryer_throughput,11,deleted_by,uuid,,,,YES,
+oee,notification_readers,1,notification_reader_id,bigint,,64,0,NO,nextval('notification_readers_notification_reader_id_seq'::regclass)
+oee,notification_readers,2,notification_id,integer,,32,0,YES,
+oee,notification_readers,3,user_id,uuid,,,,YES,
+oee,notification_readers,4,created_at,timestamp without time zone,,,,YES,now()
+oee,notification_readers,5,updated_at,timestamp without time zone,,,,YES,
+oee,notifications,1,notification_id,integer,,32,0,NO,nextval('notifications_notification_id_seq'::regclass)
+oee,notifications,2,line_id,smallint,,16,0,YES,
+oee,notifications,3,equipment_id,integer,,32,0,YES,
+oee,notifications,4,type,character varying,50,,,YES,
+oee,notifications,5,module,ARRAY,,,,YES,
+oee,notifications,6,header,character varying,255,,,YES,
+oee,notifications,7,message,character varying,1024,,,YES,
+oee,notifications,8,additional_info,jsonb,,,,YES,
+oee,notifications,9,created_at,timestamp without time zone,,,,YES,now()
+oee,oee_components,1,oee_component_id,smallint,,16,0,NO,nextval('oee_components_oee_component_id_seq'::regclass)
+oee,oee_components,2,oee_component_name,character varying,100,,,YES,
+oee,oee_components,3,created_at,timestamp without time zone,,,,YES,CURRENT_TIMESTAMP
+oee,oee_components,4,created_by,uuid,,,,YES,
+oee,oee_components,5,deleted_at,timestamp without time zone,,,,YES,'9999-12-31 23:59:59'::timestamp without time zone
+oee,oee_components,6,deleted_by,uuid,,,,YES,
+oee,overrun_records,1,overrun_record_id,integer,,32,0,NO,nextval('overrun_records_overrun_record_id_seq'::regclass)
+oee,overrun_records,2,main_issue_record_id,bigint,,64,0,YES,
+oee,overrun_records,3,overrun_issue_record_id,bigint,,64,0,YES,
+oee,overrun_records,4,created_at,timestamp without time zone,,,,YES,now()
+oee,overrun_records,5,created_by,uuid,,,,YES,
+oee,overrun_records,6,deleted_at,timestamp without time zone,,,,YES,'9999-12-31 23:59:59'::timestamp without time zone
+oee,overrun_records,7,deleted_by,uuid,,,,YES,
+oee,production_config,1,production_config_id,integer,,32,0,NO,nextval('production_config_production_config_id_seq'::regclass)
+oee,production_config,2,production_config_name,character varying,32,,,NO,
+oee,production_config,3,created_at,timestamp without time zone,,,,YES,now()
+oee,production_config_eq_lines,1,equipment_id,integer,,32,0,YES,
+oee,production_config_eq_lines,2,line_id,smallint,,16,0,YES,
+oee,production_config_eq_lines,3,order,real,,24,,YES,
+oee,production_config_eq_lines,4,equipment_type,character varying,255,,,YES,
+oee,production_config_eq_lines,5,production_config_id,integer,,32,0,YES,
+oee,production_config_map,1,mapping_id,bigint,,64,0,NO,nextval('production_config_map_mapping_id_seq1'::regclass)
+oee,production_config_map,2,production_config_id,integer,,32,0,NO,
+oee,production_config_map,3,line_id,integer,,32,0,NO,
+oee,production_config_map,4,map_url,character varying,100,,,NO,
+oee,root_causes,1,root_cause_id,smallint,,16,0,NO,nextval('root_causes_root_cause_id_seq'::regclass)
+oee,root_causes,2,root_cause_name,character varying,128,,,YES,
+oee,root_causes,3,created_at,timestamp without time zone,,,,YES,now()
+oee,root_causes,4,created_by,uuid,,,,YES,
+oee,root_causes,5,deleted_at,timestamp without time zone,,,,YES,'9999-12-31 23:59:59'::timestamp without time zone
+oee,root_causes,6,deleted_by,uuid,,,,YES,
+oee,scheduled_events,1,scheduled_event_id,integer,,32,0,NO,nextval('scheduled_events_scheduled_event_id_seq'::regclass)
+oee,scheduled_events,2,issue_record_id,bigint,,64,0,YES,
+oee,scheduled_events,3,line_id,smallint,,16,0,YES,
+oee,scheduled_events,4,type,character varying,50,,,YES,
+oee,scheduled_events,5,start_time,timestamp without time zone,,,,YES,
+oee,scheduled_events,6,end_time,timestamp without time zone,,,,YES,
+oee,scheduled_events,7,status_id,integer,,32,0,YES,
+oee,scheduled_events,8,lvl1_issue_id,integer,,32,0,YES,
+oee,scheduled_events,9,lvl2_issue_id,integer,,32,0,YES,
+oee,scheduled_events,10,lvl3_issue_id,integer,,32,0,YES,
+oee,scheduled_events,11,critical_asset,character varying,100,,,YES,
+oee,scheduled_events,12,additional_info,jsonb,,,,YES,
+oee,scheduled_events,13,created_at,timestamp without time zone,,,,YES,CURRENT_TIMESTAMP
+oee,scheduled_events,14,created_by,uuid,,,,YES,
+oee,scheduled_events,15,deleted_at,timestamp without time zone,,,,YES,
+oee,scheduled_events,16,deleted_by,uuid,,,,YES,
+oee,scheduled_events,17,status_record_id,bigint,,64,0,YES,
+oee,status_record_logs,1,status_record_log_id,integer,,32,0,NO,nextval('status_record_logs_status_record_log_id_seq'::regclass)
+oee,status_record_logs,2,status_record_id,integer,,32,0,YES,
+oee,status_record_logs,3,type,character varying,32,,,YES,
+oee,status_record_logs,4,line_id,smallint,,16,0,YES,
+oee,status_record_logs,5,equipment_id,integer,,32,0,YES,
+oee,status_record_logs,6,status_id,integer,,32,0,YES,
+oee,status_record_logs,7,start_time,timestamp without time zone,,,,YES,
+oee,status_record_logs,8,end_time,timestamp without time zone,,,,YES,
+oee,status_record_logs,9,duration,real,,24,,YES,
+oee,status_record_logs,10,remarks,character varying,1024,,,YES,
+oee,status_record_logs,11,created_at,timestamp without time zone,,,,YES,CURRENT_TIMESTAMP
+oee,status_record_logs,12,created_by,uuid,,,,YES,
+oee,status_record_logs,13,is_ack,boolean,,,,YES,
+oee,status_record_logs,15,image_path,character varying,1024,,,YES,
+oee,status_record_logs,16,sub_equipment_id,integer,,32,0,YES,
+oee,status_record_logs,17,alarm_ids,ARRAY,,,,YES,
+oee,status_record_logs,18,supervisor_remark_id,integer,,32,0,YES,
+oee,status_record_logs,19,additional_info,jsonb,,,,YES,
+oee,status_record_logs,20,planned_start_time,timestamp without time zone,,,,YES,
+oee,status_record_logs,21,planned_end_time,timestamp without time zone,,,,YES,
+oee,status_records,1,status_record_id,bigint,,64,0,NO,nextval('status_records_status_record_id_seq'::regclass)
+oee,status_records,2,type,character varying,32,,,YES,
+oee,status_records,3,line_id,smallint,,16,0,YES,
+oee,status_records,4,equipment_id,integer,,32,0,YES,
+oee,status_records,5,status_id,integer,,32,0,YES,
+oee,status_records,6,start_time,timestamp without time zone,,,,YES,
+oee,status_records,7,end_time,timestamp without time zone,,,,YES,
+oee,status_records,8,duration,real,,24,,YES,
+oee,status_records,9,remarks,character varying,1024,,,YES,
+oee,status_records,10,created_at,timestamp without time zone,,,,YES,CURRENT_TIMESTAMP
+oee,status_records,11,created_by,uuid,,,,YES,
+oee,status_records,12,deleted_at,timestamp without time zone,,,,YES,
+oee,status_records,13,deleted_by,uuid,,,,YES,
+oee,status_records,14,updated_at,timestamp without time zone,,,,YES,
+oee,status_records,15,updated_by,uuid,,,,YES,
+oee,status_records,16,is_ack,boolean,,,,YES,false
+oee,status_records,18,image_path,character varying,1024,,,YES,
+oee,status_records,19,sub_equipment_id,integer,,32,0,YES,
+oee,status_records,20,alarm_ids,ARRAY,,,,YES,
+oee,status_records,21,supervisor_remark_id,integer,,32,0,YES,
+oee,status_records,22,additional_info,jsonb,,,,YES,
+oee,status_records,23,planned_start_time,timestamp without time zone,,,,YES,
+oee,status_records,24,planned_end_time,timestamp without time zone,,,,YES,
+oee,status_records,25,resolve_start_time,timestamp without time zone,,,,YES,
+oee,status_records,26,resolve_end_time,timestamp without time zone,,,,YES,
+oee,status_records,27,related_issue_rec_id,bigint,,64,0,YES,
+oee,status_records,28,related_status_rec_id,bigint,,64,0,YES,
+oee,statuses,1,status_id,smallint,,16,0,NO,nextval('statuses_status_id_seq'::regclass)
+oee,statuses,2,status_name,character varying,100,,,YES,
+oee,statuses,3,priority,real,,24,,YES,
+oee,statuses,4,created_at,timestamp without time zone,,,,YES,CURRENT_TIMESTAMP
+oee,statuses,5,created_by,uuid,,,,YES,
+oee,statuses,6,deleted_at,timestamp without time zone,,,,YES,'9999-12-31 23:59:59'::timestamp without time zone
+oee,statuses,7,deleted_by,uuid,,,,YES,
+oee,sub_equipments,1,sub_equipment_id,integer,,32,0,NO,nextval('sub_equipments_sub_equipment_id_seq'::regclass)
+oee,sub_equipments,2,sub_equipment_name,character varying,255,,,YES,
+oee,sub_equipments,3,equipment_type,character varying,255,,,YES,
+oee,sub_equipments,4,created_at,timestamp without time zone,,,,YES,CURRENT_TIMESTAMP
+oee,sub_equipments,5,created_by,uuid,,,,YES,
+oee,sub_equipments,6,deleted_at,timestamp without time zone,,,,YES,'9999-12-31 23:59:59'::timestamp without time zone
+oee,sub_equipments,7,deleted_by,uuid,,,,YES,
+oee,supervisor_remarks,1,supervisor_remark_id,integer,,32,0,NO,nextval('supervisor_remarks_supervisor_remark_id_seq'::regclass)
+oee,supervisor_remarks,2,root_cause_id,smallint,,16,0,YES,
+oee,supervisor_remarks,3,remarks,character varying,1024,,,YES,
+oee,supervisor_remarks,4,created_at,timestamp without time zone,,,,YES,CURRENT_TIMESTAMP
+oee,supervisor_remarks,5,created_by,uuid,,,,YES,
+oee,supervisor_remarks,6,deleted_at,timestamp without time zone,,,,YES,'9999-12-31 23:59:59'::timestamp without time zone
+oee,supervisor_remarks,7,deleted_by,uuid,,,,YES,
+oee,thresholds,1,threshold_id,integer,,32,0,NO,nextval('thresholds_threshold_id_seq'::regclass)
+oee,thresholds,2,line_id,smallint,,16,0,YES,
+oee,thresholds,3,type,character varying,32,,,YES,
+oee,thresholds,4,te_threshold_value,real,,24,,YES,
+oee,thresholds,5,ne_threshold_value,real,,24,,YES,
+oee,thresholds,6,threshold_uom,character varying,32,,,YES,
+oee,thresholds,7,is_upper,boolean,,,,YES,false
+oee,thresholds,8,created_at,timestamp without time zone,,,,YES,CURRENT_TIMESTAMP
+oee,thresholds,9,created_by,uuid,,,,YES,
+oee,thresholds,10,deleted_at,timestamp without time zone,,,,YES,'9999-12-31 23:59:59'::timestamp without time zone
+oee,thresholds,11,deleted_by,uuid,,,,YES,
+oee,trailing_status_log,1,id,bigint,,64,0,NO,nextval('trailing_status_log_id_seq'::regclass)
+oee,trailing_status_log,2,status_record_id,bigint,,64,0,YES,
+oee,trailing_status_log,3,issue_record_id,bigint,,64,0,YES,
+oee,trailing_status_log,4,line_id,integer,,32,0,YES,
+oee,trailing_status_log,5,equipment_id,integer,,32,0,YES,
+oee,trailing_status_log,6,type,character varying,16,,,NO,
+oee,trailing_status_log,7,original_start_time,timestamp without time zone,,,,NO,
+oee,trailing_status_log,8,next_start_time,timestamp without time zone,,,,NO,
+oee,trailing_status_log,9,corrected_at,timestamp without time zone,,,,NO,now()
+oee,trailing_status_log,10,supposed_min_durations,double precision,,53,,YES,
+oee,trailing_status_log,11,lag_min_from_start,double precision,,53,,YES,
+oee,trailing_status_log,12,lag_min_from_end,double precision,,53,,YES,
