@@ -1,44 +1,44 @@
 ﻿Table Name,Responsibility,Group
-bmk_comparison_machines,Business Data,Bagmaker Comparison
-bmk_comparison_mappings,Business Data,Bagmaker Comparison
-canister_height_to_sizes,Admin Configuration,Canister Data
-canister_heights,Admin Configuration,Canister Data
-canister_label_per_sizes,Admin Configuration,Canister Data
-canister_labeling_speeds,Admin Configuration,Canister Data
-canister_speed_machine_proportions,Admin Configuration,Canister Data
-canister_speeds,Admin Configuration,Canister Data
-canister_piece_counters,Business Data,Canister Data
-changeover_thresholds,Admin Configuration,Efficiency
-non_pc_fryer_throughput,Admin Configuration,Efficiency
-thresholds,Admin Configuration,Efficiency
-efficiencies,Business Data,Efficiency
-net_status_records,Business Data,"Efficiency, Status & Issue Monitoring"
-net_issue_records,Business Data,"Efficiency, Status & Issue Monitoring"
-file_to_issue_records,Business Data,Feedback Input
-file_to_supervisor_remarks,Business Data,Feedback Input
-files,Business Data,Feedback Input
-issue_record_logs,Business Data,Feedback Input
-line_to_equipment_issues,Business Data,Feedback Input
-overrun_records,Business Data,Feedback Input
-status_record_logs,Business Data,Feedback Input
-supervisor_remarks,Business Data,Feedback Input
-issue_categories,Master Reference,Feedback Input
-issues,Master Reference,Feedback Input
-root_causes,Master Reference,Feedback Input
-statuses,Master Reference,Feedback Input
-sub_equipments,Master Reference,Feedback Input
-issue_records,Business Data,"Feedback Input, Status & Issue Monitoring"
-status_records,Business Data,"Feedback Input, Status & Issue Monitoring"
-isometric_reference,Master Reference,Isometric Map
-isometric_zoom,Master Reference,Isometric Map
-notification_readers,Business Data,Notification
-notifications,Business Data,Notification
-machine_flavors,Admin Configuration,Production Configuration
-line_configurations,Business Data,Production Configuration
-alarms,Master Reference,Production Configuration
-equipment_lines,Master Reference,Production Configuration
-production_config,Master Reference,Production Configuration
-production_config_eq_lines,Master Reference,Production Configuration
-production_config_map,Master Reference,Production Configuration
-scheduled_events,Business Data,Status & Issue Monitoring
-trailing_status_log,Business Data,Status & Issue Monitoring
+bmk_comparison_machines,business,Bagmaker Comparison
+bmk_comparison_mappings,business,Bagmaker Comparison
+canister_height_to_sizes,admin,Canister Data
+canister_heights,admin,Canister Data
+canister_label_per_sizes,admin,Canister Data
+canister_labeling_speeds,admin,Canister Data
+canister_speed_machine_proportions,admin,Canister Data
+canister_speeds,admin,Canister Data
+canister_piece_counters,business,Canister Data
+changeover_thresholds,admin,Efficiency
+non_pc_fryer_throughput,admin,Efficiency
+thresholds,admin,Efficiency
+efficiencies,business,Efficiency
+net_status_records,business,"Efficiency, Status & Issue Monitoring"
+net_issue_records,business,"Efficiency, Status & Issue Monitoring"
+file_to_issue_records,business,"Feedback Input, Line Feedback, Equipment Feedback"
+file_to_supervisor_remarks,business,"Feedback Input, Line Feedback, Equipment Feedback"
+files,business,"Feedback Input, Line Feedback, Equipment Feedback"
+issue_record_logs,business,"Feedback Input, Line Feedback"
+line_to_equipment_issues,business,"Feedback Input, Line Feedback"
+overrun_records,business,"Feedback Input, Line Feedback"
+status_record_logs,business,"Feedback Input, Equipment Feedback"
+supervisor_remarks,business,"Feedback Input, Line Feedback, Equipment Feedback"
+issue_categories,master,"Feedback Input, Line Feedback"
+issues,master,"Feedback Input, Line Feedback"
+root_causes,master,"Feedback Input, Line Feedback"
+statuses,master,"Feedback Input, Equipment Feedbak"
+sub_equipments,master,"Feedback Input, Equipment Feedbak"
+issue_records,business,"Feedback Input, Status & Issue Monitoring, Line Feedback"
+status_records,business,"Feedback Input, Status & Issue Monitoring, Equipment Feedback"
+isometric_reference,master,Isometric Map
+isometric_zoom,master,Isometric Map
+notification_readers,business,Notification
+notifications,business,Notification
+machine_flavors,admin,Production Configuration
+line_configurations,business,Production Configuration
+alarms,master,Asset Management
+equipment_lines,master,Asset Management
+production_config,master,Production Configuration
+production_config_eq_lines,master,Production Configuration
+production_config_map,master,Production Configuration
+scheduled_events,business,Status & Issue Monitoring
+trailing_status_log,business,Status & Issue Monitoring
